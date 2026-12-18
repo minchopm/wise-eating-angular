@@ -5,7 +5,7 @@ import { SITE } from '../../core/site';
 import { PageHeadComponent } from '../../shared/page-head';
 
 /** The date the text below last changed materially. */
-const UPDATED = '2026-08-24';
+const UPDATED = '2026-12-18';
 
 /**
  * The privacy policy.
@@ -29,7 +29,7 @@ const UPDATED = '2026-08-24';
       title="Privacy Policy"
       eyebrow="Legal"
       lede="What Wise Eating does and does not know about you."
-      meta="Last updated 24 August 2026"
+      meta="Last updated 18 December 2026"
     />
 
     <section class="section">
@@ -106,21 +106,13 @@ const UPDATED = '2026-08-24';
         </p>
 
         <h2>Advertising</h2>
-        <p>
-          The free tier of the app shows adverts supplied by a third-party advertising network. To
-          serve them, that network may process an advertising identifier, coarse location derived
-          from your IP address, and technical information about your device. It does not receive
-          your food diary, your plans, your health entries or anything else you record in the app.
-        </p>
-        <p>
-          On iOS, tracking across apps and websites requires your explicit permission through App
-          Tracking Transparency. If you decline, adverts are still shown but are not personalised.
-          You can change your answer at any time in
-          <strong>Settings → Privacy &amp; Security → Tracking</strong>.
-        </p>
-        <p>
-          Any paid tier that removes advertising removes this processing along with it.
-        </p>
+        <p>The free iOS app uses Google AdMob. Your food diary, meal plans and workout notes are not ad targeting data.</p>
+        <p>When the advertising SDK contacts Google, Google receives the IP address and may estimate an approximate location from it. Google may link this location, a device identifier, app interactions such as launches or taps, and ad impressions or clicks to your device. These signals can help deliver and measure third-party ads, evaluate our own advertising and analyze how the app is used.</p>
+        <p>Crash reports help diagnose failures. Performance metrics and other technical diagnostics can help Google analyze reliability and measure advertising performance. These diagnostics are classified as not linked to your identity in the App Store disclosure. Google’s consent tools (User Messaging Platform) may also use approximate location, product interactions and performance data to determine which choices to show and operate the consent form.</p>
+        <p>On versions that support tracking, a device identifier may be used for advertising across other companies’ apps or sites only if you grant Apple’s tracking permission. You can review that permission in iOS Settings under Privacy &amp; Security, then Tracking.</p>
+        <p>Where available, open the app’s privacy options to review or withdraw advertising consent. This choice is separate from Apple’s tracking permission.</p>
+        <p>Google retains information for different periods depending on its purpose. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses data from partner apps</a>, <a href="https://policies.google.com/technologies/retention">Google’s retention policy</a> and <a href="https://policies.google.com/privacy#infochoices">Google’s privacy controls</a>. To request access to or deletion of information held by Arte Soft, use the privacy contact in this policy and identify the app.</p>
+        <p>A paid tier that removes ads stops the display of ads while that tier is active.</p>
 
         <h2>This website</h2>
         <p>
